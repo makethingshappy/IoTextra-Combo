@@ -1,7 +1,7 @@
 This folder covers versions 3-03 and 3-04. Version 3-04 includes minor revisions over v3-03; hardware QR code references v3-03.
 
 <!-- OVERVIEW_START -->
-> **2x AI-ADS1115 + 2x SPDT - IoTextra Combo**
+> **2 Analog Inputs (ADS1115) + 2 SPDT Relays - IoTextra Combo**
 >
 > 2 differential analog inputs (16-bit ADS1115) + 2 SPDT relays · 10A · 250VAC / 30VDC · GPIO and/or I²C
 >
@@ -15,7 +15,7 @@ This folder covers versions 3-03 and 3-04. Version 3-04 includes minor revisions
 >
 > HOST and Qwiic connectors · 47×56 mm · 5 VDC supply · compatible with IoTsmart and IoTbase · Open Hardware
 <!-- OVERVIEW_END -->
-![software](5-logo.svg)
+![software](6-logo.svg)
 ## Hardware Synergy
 
 🔌 **Standalone:** Relay control is available through the HOST connector, or via the I²C bus using the onboard I/O expander. Analog readings are available via the I²C bus.
