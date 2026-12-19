@@ -16,6 +16,16 @@ This folder covers versions 3-03 and 3-04. Version 3-04 includes minor revisions
 > HOST and Qwiic connectors · 47×56 mm · 5 VDC supply · compatible with IoTsmart and IoTbase · Open Hardware
 <!-- OVERVIEW_END -->
 ![software](5-logo.svg)
+## Hardware Synergy
+
+🔌 **Standalone:** Relay control is available through the HOST connector, or via the I²C bus using the onboard I/O expander. Analog readings are available via the I²C bus.
+
+🧠 **Smart:** An IoTsmart module is inserted vertically into the HOST connector. Analog data, relay control, and the 5V module supply are provided through HOST, powered from the IoTsmart module.<br>
+*Exception: with IoTsmart v.2.xx (V-HOST connector), SKU 040601304312, 040601304322, 040601304722, 040601304812, 040601304822 can be installed only with a spacer (Height Extender) or via a cable connection.*
+
+🏗 **Mezzanine:** The module is installed into an IoTbase carrier board. Analog data, relay control, and the 5V module supply are provided through HOST.<br>
+*Exception: SKU 040601304312, 040601304322, 040601304722, 040601304812, 040601304822 can be installed only with a spacer (Height Extender) or via a cable connection.*
+
 ## SKU
 See [SKU.md](../SKU.md)
 ## Version history
